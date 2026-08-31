@@ -27,4 +27,4 @@ Desarrollar un script en Python que represente y gestione la ocupación de una s
 
 1. Clonar o descargar este repositorio:
    ```bash
-   git clone <URL_DE_TU_REPOSITORIO>
+   git clone https://github.com/Guti-W/reserva-asientos-cine.git
